@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    font-family: serif;
+    background-color: #eee;
+    flex-direction: column-reverse;
+}
+
+.logo {
+    font-family: serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(200, 235, 211);
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.nav-logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+.container{
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    margin: auto;
+    gap: 20px;
+    
+}
+
+.content{
+    flex: 1;
+}
+#tentang{
+    flex: 1;
+}
+
+.sidebar{
+    flex: 0 0 300px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    height: auto;
+    
+}
+
+.sidebar img{
+    width: 80%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+    
+    
+}
+
+
+.gallery {
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; 
+    background-color: #fff;
+    border-radius: 10px;
+    border: solid 5px black;
+}
+
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 80%;
+}
+
+.about img {
+  width: 100%;
+  max-width: 450px; 
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    margin-top: 30px;
+    padding: 10px;
+}
